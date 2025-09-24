@@ -1,0 +1,73 @@
+/* Custom CSS for My Favorite City Website */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    padding-top: 56px; /* Adjust for fixed navbar */
+}
+
+/* Header (Masthead) Section */
+header.masthead {
+    position: relative;
+    /* Replace with a high-quality image of Bangalore's skyline or a landmark */
+    background: linear-gradient(to bottom, rgb(250, 0, 0) 0%, rgb(254, 229, 0) 100%), url('https://via.placeholder.com/1920x1080.png?text=Bengaluru+Skyline');
+    background-size: cover;
+    background-position: center;
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header.masthead h1, header.masthead p {
+    text-shadow: 2px 2px 4px rgba(253, 136, 1, 0.96);
+}
+
+header.masthead .btn-xl {
+    padding: 1rem 2rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+/* Section dividers */
+.divider {
+    max-width: 3.25rem;
+    height: 0.2rem;
+    margin: 1.5rem auto;
+    background-color: #f4623a; /* A vibrant orange for a pop of color */
+    border-radius: 1rem;
+    opacity: 1;
+}
+
+/* Page sections */
+.page-section {
+    padding: 8rem 0;
+}
+
+/* Restaurant and Event Cards */
+.card {
+    border: none;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Font styles */
+.text-uppercase {
+    letter-spacing: 0.1rem;
+}
+
+.text-faded {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Responsive adjustments */
+@media (min-width: 992px) {
+    header.masthead {
+        height: 100vh;
+    }
+}
